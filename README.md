@@ -1,2 +1,2 @@
-# Hospital-Service-Performance-Dashboard
-Interactive Hospital Service Performance Dashboard built with Python and Dash.
+HSP – Hospital Service Performance Dashboard
+Interactive hospital analytics platform built with Python and Dash for patient monitoring, department performance, waiting-time analysis, and patient satisfaction insights.
